@@ -1,0 +1,26 @@
+{
+  "brachiopoda.ods": {
+    "sha256": "970042b0dfa7a9639ab4c1565983257b830ab7adfb9debaff36b4946c1716180",
+    "sheet": "Brachiopoda"
+  },
+  "arthropoda-1-trilobita.ods": {
+    "sha256": "878bd56f22fa88e49bfe17202e32acd8095a393fa4f729f020034ded12669ae3",
+    "sheet": "Arthropoda 1 (Trilobita)"
+  },
+  "roestroconchia-scaphopoda-bivalves.ods": {
+    "sha256": "78ae43ea021a016727143b6348bf35e99bcda792348fd6650e4064782a86be99",
+    "sheet": "Mollusca 7"
+  },
+  "graptolithina.ods": {
+    "sha256": "49720d9f80b722ea48bfa83a27ee3166a92a729c1107a44ab68b9a05505743cf",
+    "sheet": "Graptolithina"
+  },
+  "mollusca-cephalopoda-pre-jurassic-ammonoidea.ods": {
+    "sha256": "3527739c1a49daeceb8f477545aa30443b575e239252defb538363fd7829968c",
+    "sheet": "Mollusca 4"
+  },
+  "mollusca-ammonoidea.ods": {
+    "sha256": "177cc181c9a48ed32b3bd5e4e0534650a088f1a885bdba231e8727a07f6335ac",
+    "sheet": "Mollusca 5 Cephalopoda"
+  }
+}

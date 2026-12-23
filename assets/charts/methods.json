@@ -1,0 +1,459 @@
+{
+  "ordovicien": {
+    "id": "ordovicien",
+    "title": "Crise Ordovicien–Silurien",
+    "unit": "familles",
+    "scope": "groupes marins",
+    "bins": [
+      {
+        "name": "Ordovicien inférieur–moyen regroupés",
+        "original_intervals": [
+          "Tremadoc",
+          "Arenig",
+          "Llanvirn",
+          "Llandeilo"
+        ],
+        "older_Ma": 486.85,
+        "younger_Ma": 458.2,
+        "midpoint_Ma": 472.525
+      },
+      {
+        "name": "Ordovicien supérieur regroupé",
+        "original_intervals": [
+          "Caradoc",
+          "Ashgill"
+        ],
+        "older_Ma": 458.2,
+        "younger_Ma": 443.1,
+        "midpoint_Ma": 450.65
+      },
+      {
+        "name": "Llandovery",
+        "original_intervals": [
+          "Llandovery"
+        ],
+        "older_Ma": 443.1,
+        "younger_Ma": 432.9,
+        "midpoint_Ma": 438.0
+      },
+      {
+        "name": "Wenlock",
+        "original_intervals": [
+          "Wenlock"
+        ],
+        "older_Ma": 432.9,
+        "younger_Ma": 426.7,
+        "midpoint_Ma": 429.79999999999995
+      },
+      {
+        "name": "Ludlow",
+        "original_intervals": [
+          "Ludlow"
+        ],
+        "older_Ma": 426.7,
+        "younger_Ma": 422.7,
+        "midpoint_Ma": 424.7
+      },
+      {
+        "name": "Pridoli",
+        "original_intervals": [
+          "Pridoli"
+        ],
+        "older_Ma": 422.7,
+        "younger_Ma": 419.62,
+        "midpoint_Ma": 421.15999999999997
+      }
+    ],
+    "method": "Familles nommées distinctes de la compilation historique Benton (1993), matrices fournies par le professeur. Seules les cases numériques 1 sont retenues ; « ? » est ignoré. Les durées des intervalles sont inégales : une union longue peut cumuler davantage de familles. Chaque point est placé au milieu de son intervalle ; les segments relient les points sans reconstituer une évolution instantanée. Une famille peut survivre tout en perdant de nombreuses espèces. Les valeurs ne sont donc pas des pourcentages d’espèces disparues ni des taux d’extinction.",
+    "specific_method": "Les anciens Tremadoc, Arenig, Llanvirn et Llandeilo sont réunis dans un intervalle inférieur–moyen ; Caradoc et Ashgill dans un intervalle supérieur. Corrélation approximative de grands ensembles, d’après Bergström et al. (2008), sans redistribution dans les étages modernes plus fins. La crise hirnantienne n’est pas résolue à l’intérieur du dernier ensemble ordovicien.",
+    "references": [
+      "https://stratigraphy.org/chart/",
+      "https://stratigraphy.org/correlations",
+      "https://doi.org/10.1111/j.1502-3931.2008.00136.x",
+      "https://link.springer.com/book/9780412393808"
+    ],
+    "source_compilation": "Benton (1993), The Fossil Record 2 ; ages originaux Harland et al. (1990), A Geologic Time Scale 1989. Recalage large ICS 2026/06.",
+    "reconstructions": "Illustrations artistiques générées, détails et couleurs hypothétiques ; sans valeur de preuve anatomique."
+  },
+  "devonien": {
+    "id": "devonien",
+    "title": "Crises du Dévonien supérieur",
+    "unit": "familles",
+    "scope": "groupes marins",
+    "bins": [
+      {
+        "name": "Eifélien",
+        "original_intervals": [
+          "Eifelian"
+        ],
+        "older_Ma": 393.47,
+        "younger_Ma": 387.95,
+        "midpoint_Ma": 390.71000000000004
+      },
+      {
+        "name": "Givétien",
+        "original_intervals": [
+          "Givetian"
+        ],
+        "older_Ma": 387.95,
+        "younger_Ma": 382.31,
+        "midpoint_Ma": 385.13
+      },
+      {
+        "name": "Frasnien",
+        "original_intervals": [
+          "Frasnian"
+        ],
+        "older_Ma": 382.31,
+        "younger_Ma": 372.15,
+        "midpoint_Ma": 377.23
+      },
+      {
+        "name": "Famennien",
+        "original_intervals": [
+          "Famennian"
+        ],
+        "older_Ma": 372.15,
+        "younger_Ma": 358.86,
+        "midpoint_Ma": 365.505
+      },
+      {
+        "name": "Tournaisien",
+        "original_intervals": [
+          "Tournaisian"
+        ],
+        "older_Ma": 358.86,
+        "younger_Ma": 346.7,
+        "midpoint_Ma": 352.78
+      },
+      {
+        "name": "Viséen",
+        "original_intervals": [
+          "Visean"
+        ],
+        "older_Ma": 346.7,
+        "younger_Ma": 330.3,
+        "midpoint_Ma": 338.5
+      },
+      {
+        "name": "Serpukhovien",
+        "original_intervals": [
+          "Serpukhovian"
+        ],
+        "older_Ma": 330.3,
+        "younger_Ma": 323.4,
+        "midpoint_Ma": 326.85
+      }
+    ],
+    "method": "Familles nommées distinctes de la compilation historique Benton (1993), matrices fournies par le professeur. Seules les cases numériques 1 sont retenues ; « ? » est ignoré. Les durées des intervalles sont inégales : une union longue peut cumuler davantage de familles. Chaque point est placé au milieu de son intervalle ; les segments relient les points sans reconstituer une évolution instantanée. Une famille peut survivre tout en perdant de nombreuses espèces. Les valeurs ne sont donc pas des pourcentages d’espèces disparues ni des taux d’extinction.",
+    "specific_method": "Deux épisodes sont repérés : limite Frasnien–Famennien (Kellwasser, ≈372 Ma), puis fin du Famennien (Hangenberg, ≈359 Ma). Le Famennien, long de plus de 13 Ma, peut réunir pertes et diversification : sa richesse ne mesure pas le nombre de familles au moment de la crise.",
+    "references": [
+      "https://stratigraphy.org/chart/",
+      "https://stratigraphy.org/correlations",
+      "https://doi.org/10.1111/j.1502-3931.2008.00136.x",
+      "https://link.springer.com/book/9780412393808"
+    ],
+    "source_compilation": "Benton (1993), The Fossil Record 2 ; ages originaux Harland et al. (1990), A Geologic Time Scale 1989. Recalage large ICS 2026/06.",
+    "reconstructions": "Illustrations artistiques générées, détails et couleurs hypothétiques ; sans valeur de preuve anatomique."
+  },
+  "permien": {
+    "id": "permien",
+    "title": "Crise Permien–Trias",
+    "unit": "familles",
+    "scope": "groupes marins",
+    "bins": [
+      {
+        "name": "Assélien",
+        "original_intervals": [
+          "Asselian"
+        ],
+        "older_Ma": 298.9,
+        "younger_Ma": 293.52,
+        "midpoint_Ma": 296.21
+      },
+      {
+        "name": "Sakmarien",
+        "original_intervals": [
+          "Sakmarian"
+        ],
+        "older_Ma": 293.52,
+        "younger_Ma": 290.1,
+        "midpoint_Ma": 291.81
+      },
+      {
+        "name": "Artinskien",
+        "original_intervals": [
+          "Artinskian"
+        ],
+        "older_Ma": 290.1,
+        "younger_Ma": 283.3,
+        "midpoint_Ma": 286.70000000000005
+      },
+      {
+        "name": "Kungurien regroupé",
+        "original_intervals": [
+          "Kungurian",
+          "Ufimian"
+        ],
+        "older_Ma": 283.3,
+        "younger_Ma": 274.4,
+        "midpoint_Ma": 278.85
+      },
+      {
+        "name": "Guadalupien–Lopingien regroupés",
+        "original_intervals": [
+          "Kazanian",
+          "Tatarian"
+        ],
+        "older_Ma": 274.4,
+        "younger_Ma": 251.902,
+        "midpoint_Ma": 263.15099999999995
+      },
+      {
+        "name": "Trias inférieur",
+        "original_intervals": [
+          "Scythian"
+        ],
+        "older_Ma": 251.902,
+        "younger_Ma": 247,
+        "midpoint_Ma": 249.451
+      },
+      {
+        "name": "Anisien",
+        "original_intervals": [
+          "Anisian"
+        ],
+        "older_Ma": 247,
+        "younger_Ma": 241.464,
+        "midpoint_Ma": 244.232
+      },
+      {
+        "name": "Ladinien",
+        "original_intervals": [
+          "Ladinian"
+        ],
+        "older_Ma": 241.464,
+        "younger_Ma": 237,
+        "midpoint_Ma": 239.232
+      },
+      {
+        "name": "Carnien",
+        "original_intervals": [
+          "Carnian"
+        ],
+        "older_Ma": 237,
+        "younger_Ma": 227.3,
+        "midpoint_Ma": 232.15
+      },
+      {
+        "name": "Norien",
+        "original_intervals": [
+          "Norian"
+        ],
+        "older_Ma": 227.3,
+        "younger_Ma": 205.7,
+        "midpoint_Ma": 216.5
+      },
+      {
+        "name": "Rhétien",
+        "original_intervals": [
+          "Rhaetian"
+        ],
+        "older_Ma": 205.7,
+        "younger_Ma": 201.4,
+        "midpoint_Ma": 203.55
+      }
+    ],
+    "method": "Familles nommées distinctes de la compilation historique Benton (1993), matrices fournies par le professeur. Seules les cases numériques 1 sont retenues ; « ? » est ignoré. Les durées des intervalles sont inégales : une union longue peut cumuler davantage de familles. Chaque point est placé au milieu de son intervalle ; les segments relient les points sans reconstituer une évolution instantanée. Une famille peut survivre tout en perdant de nombreuses espèces. Les valeurs ne sont donc pas des pourcentages d’espèces disparues ni des taux d’extinction.",
+    "specific_method": "Les anciens Kungurien et Ufimien sont réunis ; les anciens Kazanien et Tatarien sont réunis. Le Scythien correspond ici au Trias inférieur regroupé. Le point du Trias inférieur intègre plusieurs millions d’années de reprise ; il ne mesure pas le minimum de la crise.",
+    "references": [
+      "https://stratigraphy.org/chart/",
+      "https://stratigraphy.org/correlations",
+      "https://doi.org/10.1111/j.1502-3931.2008.00136.x",
+      "https://link.springer.com/book/9780412393808"
+    ],
+    "source_compilation": "Benton (1993), The Fossil Record 2 ; ages originaux Harland et al. (1990), A Geologic Time Scale 1989. Recalage large ICS 2026/06.",
+    "reconstructions": "Illustrations artistiques générées, détails et couleurs hypothétiques ; sans valeur de preuve anatomique."
+  },
+  "trias": {
+    "id": "trias",
+    "title": "Crise Trias–Jurassique",
+    "unit": "familles",
+    "scope": "groupes marins",
+    "bins": [
+      {
+        "name": "Ladinien",
+        "original_intervals": [
+          "Ladinian"
+        ],
+        "older_Ma": 241.464,
+        "younger_Ma": 237,
+        "midpoint_Ma": 239.232
+      },
+      {
+        "name": "Carnien",
+        "original_intervals": [
+          "Carnian"
+        ],
+        "older_Ma": 237,
+        "younger_Ma": 227.3,
+        "midpoint_Ma": 232.15
+      },
+      {
+        "name": "Norien",
+        "original_intervals": [
+          "Norian"
+        ],
+        "older_Ma": 227.3,
+        "younger_Ma": 205.7,
+        "midpoint_Ma": 216.5
+      },
+      {
+        "name": "Rhétien",
+        "original_intervals": [
+          "Rhaetian"
+        ],
+        "older_Ma": 205.7,
+        "younger_Ma": 201.4,
+        "midpoint_Ma": 203.55
+      },
+      {
+        "name": "Hettangien",
+        "original_intervals": [
+          "Hettangian"
+        ],
+        "older_Ma": 201.4,
+        "younger_Ma": 199.5,
+        "midpoint_Ma": 200.45
+      },
+      {
+        "name": "Sinémurien",
+        "original_intervals": [
+          "Sinemurian"
+        ],
+        "older_Ma": 199.5,
+        "younger_Ma": 192.9,
+        "midpoint_Ma": 196.2
+      },
+      {
+        "name": "Pliensbachien",
+        "original_intervals": [
+          "Pliensbachian"
+        ],
+        "older_Ma": 192.9,
+        "younger_Ma": 184.2,
+        "midpoint_Ma": 188.55
+      },
+      {
+        "name": "Toarcien",
+        "original_intervals": [
+          "Toarcian"
+        ],
+        "older_Ma": 184.2,
+        "younger_Ma": 174.7,
+        "midpoint_Ma": 179.45
+      }
+    ],
+    "method": "Familles nommées distinctes de la compilation historique Benton (1993), matrices fournies par le professeur. Seules les cases numériques 1 sont retenues ; « ? » est ignoré. Les durées des intervalles sont inégales : une union longue peut cumuler davantage de familles. Chaque point est placé au milieu de son intervalle ; les segments relient les points sans reconstituer une évolution instantanée. Une famille peut survivre tout en perdant de nombreuses espèces. Les valeurs ne sont donc pas des pourcentages d’espèces disparues ni des taux d’extinction.",
+    "specific_method": "Les familles sont décomptées dans les intervalles Ladinien à Toarcien. Un nombre de familles de bivalves stable à la transition peut masquer un renouvellement des genres et des espèces à l’intérieur des familles.",
+    "references": [
+      "https://stratigraphy.org/chart/",
+      "https://stratigraphy.org/correlations",
+      "https://doi.org/10.1111/j.1502-3931.2008.00136.x",
+      "https://link.springer.com/book/9780412393808"
+    ],
+    "source_compilation": "Benton (1993), The Fossil Record 2 ; ages originaux Harland et al. (1990), A Geologic Time Scale 1989. Recalage large ICS 2026/06.",
+    "reconstructions": "Illustrations artistiques générées, détails et couleurs hypothétiques ; sans valeur de preuve anatomique."
+  },
+  "cretace": {
+    "id": "cretace",
+    "title": "Crise Crétacé–Paléogène",
+    "unit": "familles",
+    "scope": "groupes marins",
+    "bins": [
+      {
+        "name": "Turonien",
+        "original_intervals": [
+          "Turonian"
+        ],
+        "older_Ma": 93.9,
+        "younger_Ma": 89.8,
+        "midpoint_Ma": 91.85
+      },
+      {
+        "name": "Coniacien",
+        "original_intervals": [
+          "Coniacian"
+        ],
+        "older_Ma": 89.8,
+        "younger_Ma": 85.7,
+        "midpoint_Ma": 87.75
+      },
+      {
+        "name": "Santonien",
+        "original_intervals": [
+          "Santonian"
+        ],
+        "older_Ma": 85.7,
+        "younger_Ma": 83.6,
+        "midpoint_Ma": 84.65
+      },
+      {
+        "name": "Campanien",
+        "original_intervals": [
+          "Campanian"
+        ],
+        "older_Ma": 83.6,
+        "younger_Ma": 72.2,
+        "midpoint_Ma": 77.9
+      },
+      {
+        "name": "Maastrichtien",
+        "original_intervals": [
+          "Maastrichtian"
+        ],
+        "older_Ma": 72.2,
+        "younger_Ma": 66,
+        "midpoint_Ma": 69.1
+      },
+      {
+        "name": "Paléocène regroupé",
+        "original_intervals": [
+          "Danian",
+          "Thanetian"
+        ],
+        "older_Ma": 66,
+        "younger_Ma": 56,
+        "midpoint_Ma": 61.0
+      },
+      {
+        "name": "Yprésien",
+        "original_intervals": [
+          "Ypresian"
+        ],
+        "older_Ma": 56,
+        "younger_Ma": 48.07,
+        "midpoint_Ma": 52.035
+      },
+      {
+        "name": "Lutétien",
+        "original_intervals": [
+          "Lutetian"
+        ],
+        "older_Ma": 48.07,
+        "younger_Ma": 41.03,
+        "midpoint_Ma": 44.55
+      }
+    ],
+    "method": "Familles nommées distinctes de la compilation historique Benton (1993), matrices fournies par le professeur. Seules les cases numériques 1 sont retenues ; « ? » est ignoré. Les durées des intervalles sont inégales : une union longue peut cumuler davantage de familles. Chaque point est placé au milieu de son intervalle ; les segments relient les points sans reconstituer une évolution instantanée. Une famille peut survivre tout en perdant de nombreuses espèces. Les valeurs ne sont donc pas des pourcentages d’espèces disparues ni des taux d’extinction.",
+    "specific_method": "Les anciennes colonnes Danien et Thanétien sont réunies dans le Paléocène (66–56 Ma), car le tableau ne distingue pas le Sélandien. Cela évite de laisser un intervalle fictivement vide ou d’attribuer des présences à un étage plus fin. Les trois courbes concernent uniquement des groupes marins ; les mammifères ne sont pas représentés.",
+    "references": [
+      "https://stratigraphy.org/chart/",
+      "https://stratigraphy.org/correlations",
+      "https://doi.org/10.1111/j.1502-3931.2008.00136.x",
+      "https://link.springer.com/book/9780412393808"
+    ],
+    "source_compilation": "Benton (1993), The Fossil Record 2 ; ages originaux Harland et al. (1990), A Geologic Time Scale 1989. Recalage large ICS 2026/06.",
+    "reconstructions": "Illustrations artistiques générées, détails et couleurs hypothétiques ; sans valeur de preuve anatomique."
+  }
+}
