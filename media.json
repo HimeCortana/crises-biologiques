@@ -1,0 +1,217 @@
+{
+  "ordovicien": [
+    {
+      "file": "assets/evidence/ord-section.jpg",
+      "title": "Une archive de la fin de l’Ordovicien",
+      "note": "Affleurement de Wangjiawan, Chine : couches de la Formation de Wufeng, à la base de l’Hirnantien. Ces couches se repèrent notamment par leurs graptolites. Cette vue situe l’archive ; elle ne suffit pas à démontrer une glaciation ou une anoxie.",
+      "credit": "Woudloper",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hirnantian_GSSP_1.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Hirnantian_GSSP_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4080,
+      "height": 3060
+    },
+    {
+      "file": "assets/ordovicien.jpg",
+      "title": "Un organisme enregistré dans la roche",
+      "note": "Orthograptus quadrimucronatus : un graptolite disparu à la fin de l’Ordovicien. Comparer les fossiles de couches successives et de nombreux sites permet d’identifier un renouvellement des faunes.",
+      "credit": "National Park Service / Ariana Miranda",
+      "license": "Document NPS",
+      "licenseURL": "https://www.nps.gov/subjects/digital/nps-data-api.htm",
+      "source": "https://www.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+      "original": "https://www.nps.gov/subjects/fossils/images/Fig-3-DEWA-miranda_etal_2018_DEWA_paleo_inventory.jpg",
+      "width": 960,
+      "height": 540
+    },
+    {
+      "file": "assets/evidence/ord-sahara.jpg",
+      "title": "Stries et rainures glaciaires du Tassili n’Ajjer",
+      "note": "Sahara, frontière Algérie–Libye. Dallage glaciaire attribué à l’Ordovicien supérieur, documenté par l’IUGS. Les rainures sont visibles à la surface du grès.",
+      "credit": "Document IUGS Geoheritage · Tassili n’Ajjer",
+      "license": "Photographie publiée par l’IUGS",
+      "licenseURL": "https://iugs-geoheritage.org/geoheritage_sites/the-ordovician-glacial-pavements-of-the-tassili-najjer/",
+      "source": "https://iugs-geoheritage.org/geoheritage_sites/the-ordovician-glacial-pavements-of-the-tassili-najjer/",
+      "original": "https://iugs-geoheritage.org/wp-content/uploads/2024/07/117-1-Ordovician-glacial-pavements-Tassili-nAjjer.jpg"
+    }
+  ],
+  "devonien": [
+    {
+      "file": "assets/evidence/dev-coumiac.jpg",
+      "title": "Les couches du Dévonien à Coumiac",
+      "note": "Carrière de Coumiac, Hérault. Le site conserve la transition Frasnien–Famennien. Pour reconnaître un horizon de crise, les géologues croisent la succession des couches, les fossiles et les analyses ; la photographie seule n’identifie pas la cause.",
+      "credit": "Lionel DUCHOISELLE / Géodiversité.NET",
+      "license": "CC BY-SA 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "source": "https://www.geodiversite.net/media3214",
+      "original": "https://www.geodiversite.net/IMG/jpg/2024-02-27_116.jpg"
+    },
+    {
+      "file": "assets/evidence/dev-record.png",
+      "title": "Kellwasser : une coupe et des mesures réelles",
+      "note": "Figure 2 de Da Silva et al. (2020), Steinbruch Schmidt (Allemagne). Les bandes grises repèrent les niveaux de Kellwasser ; la courbe δ¹³C enregistre une perturbation du cycle du carbone. Document original en anglais : les courbes présentent des mesures et des interprétations publiées.",
+      "credit": "Da Silva et al. (2020), Scientific Reports, fig. 2",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://doi.org/10.1038/s41598-020-69097-6",
+      "original": "https://media.springernature.com/full/springer-static/image/art%3A10.1038%2Fs41598-020-69097-6/MediaObjects/41598_2020_69097_Fig2_HTML.png"
+    },
+    {
+      "file": "assets/evidence/dev-dunkleosteus-real.jpg",
+      "title": "Crâne fossile de Dunkleosteus terrelli",
+      "note": "Spécimen réel exposé au Cleveland Museum of Natural History. Cleveland Shale, Famennien (Dévonien supérieur), Rocky River Valley, Ohio, États-Unis. Ce crâne ne correspond pas à un moulage.",
+      "credit": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Dunkleosteus_terrelli_(fossil_fish)_(Cleveland_Shale_Member,_Ohio_Shale,_Upper_Devonian;_Rocky_River_Valley,_Cleveland,_Ohio,_USA)_29_(34229490325).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/b/b0/Dunkleosteus_terrelli_%28fossil_fish%29_%28Cleveland_Shale_Member%2C_Ohio_Shale%2C_Upper_Devonian%3B_Rocky_River_Valley%2C_Cleveland%2C_Ohio%2C_USA%29_29_%2834229490325%29.jpg"
+    }
+  ],
+  "permien": [
+    {
+      "file": "assets/evidence/perm-trapps.jpg",
+      "title": "Les trapps de Sibérie aujourd’hui",
+      "note": "Krasnye Kamni, région de Norilsk : reliefs de roches magmatiques associés aux trapps. Leur âge et leur lien avec la crise se déterminent par des études géologiques et des datations, pas en regardant simplement la forme du paysage.",
+      "credit": "Timur V. Voronkov",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Redstones.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Redstones.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 3872,
+      "height": 2592
+    },
+    {
+      "file": "assets/evidence/perm-basalt.jpg",
+      "title": "Un échantillon de roche magmatique",
+      "note": "Surface sciée d’un basalte/dolérite des trapps de Sibérie, avec fer natif ; échantillon du Carnegie Museum. C’est une roche du magmatisme étudié, pas un dosage de CO₂ ni une preuve visuelle directe d’anoxie.",
+      "credit": "James St. John",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Native_iron_in_basalt_(Siberian_Traps_Flood_Basalt,_Permian-Triassic_boundary_times,_251_Ma;_Putoran_Plateau,_Siberia,_Russia)_2_(17338266745).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Native_iron_in_basalt_%28Siberian_Traps_Flood_Basalt%2C_Permian-Triassic_boundary_times%2C_251_Ma%3B_Putoran_Plateau%2C_Siberia%2C_Russia%29_2_%2817338266745%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 2197,
+      "height": 1266
+    },
+    {
+      "file": "assets/permien.jpg",
+      "title": "Des brachiopodes du Permien",
+      "note": "Fossiles du Grand Canyon–Parashant National Monument. Plusieurs coquilles et leurs formes sont visibles ; ce groupe perd de nombreuses lignées mais survit à la crise.",
+      "credit": "National Park Service",
+      "license": "Domaine public · NPS",
+      "licenseURL": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "source": "https://www.nps.gov/subjects/fossils/mass-extinctions-through-geologic-time.htm",
+      "original": "https://www.nps.gov/subjects/fossils/images/Fig-43-PARA-tweet_etal_2021_PARA_paleo_inventory_public.jpg"
+    },
+    {
+      "file": "assets/evidence/perm-pyrite-4.png",
+      "title": "Mesurer la taille des framboïdes de pyrite",
+      "note": "Histogrammes des diamètres, en micromètres, mesurés dans les échantillons de la coupe de Liangfengya, près de Chongqing, Chine. Li et al. (2021), figure 4.",
+      "credit": "Li et al. (2021), Scientific Reports, fig. 4",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.nature.com/articles/s41598-021-86111-7",
+      "original": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-021-86111-7/MediaObjects/41598_2021_86111_Fig4_HTML.png"
+    },
+    {
+      "file": "assets/evidence/perm-pyrite-6.png",
+      "title": "Fossiles et oxygénation à la limite Permien–Trias",
+      "note": "Liangfengya, Chine : évolution des assemblages fossiles et distribution des tailles des framboïdes dans la succession des couches. Li et al. (2021), figure 6.",
+      "credit": "Li et al. (2021), Scientific Reports, fig. 6",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://www.nature.com/articles/s41598-021-86111-7",
+      "original": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fs41598-021-86111-7/MediaObjects/41598_2021_86111_Fig6_HTML.png"
+    },
+    {
+      "file": "assets/evidence/perm-trilobite-real.jpg",
+      "title": "Un trilobite proétide du Permien",
+      "note": "Pseudophillipsia artiensis, exposé au National Museum of Natural History, Smithsonian. Ce spécimen représente le groupe des trilobites au Permien ; il ne provient pas nécessairement des dernières couches avant la crise.",
+      "credit": "Jonathan Chen",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Pseudophillipsia_NMNH.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Pseudophillipsia_NMNH.jpg"
+    }
+  ],
+  "trias": [
+    {
+      "file": "assets/evidence/trias-camp.jpg",
+      "title": "Une intrusion du CAMP : les Palisades",
+      "note": "New Jersey, États-Unis. Cette falaise expose le sill des Palisades, une intrusion de magma solidifié associée au CAMP. Les études de terrain et les datations replacent cette roche dans le magmatisme de la transition Trias–Jurassique.",
+      "credit": "Beyond My Ken",
+      "license": "CC BY-SA 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by-sa/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Hudson_River_Palisades_from_Alpine_Boat_Basin_in_fall_3.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Hudson_River_Palisades_from_Alpine_Boat_Basin_in_fall_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4608,
+      "height": 2729
+    },
+    {
+      "file": "assets/evidence/trias-mercury.jpg",
+      "title": "Le mercure dans une archive sédimentaire",
+      "note": "Figure 2 de Thibodeau et al. (2016), Muller Canyon, Nevada. Les mesures de mercure (Hg), de carbone organique et d’isotopes sont replacées dans la succession des couches. Leur variation, associée aux datations et à d’autres données, étaye l’influence du volcanisme. Graphique original en anglais.",
+      "credit": "Thibodeau et al. (2016), Nature Communications, fig. 2",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0/",
+      "source": "https://doi.org/10.1038/ncomms11147",
+      "original": "https://media.springernature.com/lw1200/springer-static/image/art%3A10.1038%2Fncomms11147/MediaObjects/41467_2016_Article_BFncomms11147_Fig2_HTML.jpg"
+    },
+    {
+      "file": "assets/evidence/trias-phytosaur-fossil.jpg",
+      "title": "Un crâne fossile de phytosaure",
+      "note": "Crâne de Smilosuchus surnommé « Renaldo », en cours de préparation au Petrified Forest National Park, avec Deb Wagner. Le spécimen provient du Trias supérieur ; il ne constitue pas, à lui seul, une coupe de la limite Trias–Jurassique.",
+      "credit": "National Park Service / Deb Wagner",
+      "license": "Domaine public · NPS",
+      "licenseURL": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "source": "https://www.nps.gov/articles/000/dwagner-pefo-lab-manager.htm",
+      "original": "https://www.nps.gov/articles/000/images/DWagner_Spring21_Figure_1.jpg",
+      "position": "center bottom"
+    }
+  ],
+  "cretace": [
+    {
+      "file": "assets/evidence/kp-boundary.jpg",
+      "title": "La limite Crétacé–Paléogène dans les roches",
+      "note": "Affleurement de Longs Canyon, Trinidad Lake State Park, Colorado. Il enregistre la transition. L’iridium ne se voit pas à l’œil nu : son enrichissement est établi par une analyse chimique.",
+      "credit": "Jeffrey Beall",
+      "license": "CC BY 4.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/4.0",
+      "source": "https://commons.wikimedia.org/wiki/File:K%E2%80%93Pg_boundary_in_Colorado.JPG",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/2/28/K%E2%80%93Pg_boundary_in_Colorado.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 4959,
+      "height": 3257
+    },
+    {
+      "file": "assets/evidence/quartz-example.jpg",
+      "title": "Reconnaître un quartz choqué : un exemple comparatif",
+      "note": "Lame mince provenant du cratère de Suvasvesi, en Finlande. Les fins plans de déformation sont des marqueurs de choc. ATTENTION : cette image ne provient pas de Chicxulub et n’est pas une preuve de la crise de 66 Ma ; elle sert à apprendre à reconnaître le type d’indice.",
+      "credit": "Martin Schmieder",
+      "license": "CC BY 3.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/3.0",
+      "source": "https://commons.wikimedia.org/wiki/File:Suvasvesi_shocked_quartz.jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/3/31/Suvasvesi_shocked_quartz.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "width": 1232,
+      "height": 972
+    },
+    {
+      "file": "assets/evidence/kp-ammonite-fossils.jpg",
+      "title": "Des ammonites fossiles du Crétacé supérieur",
+      "note": "Planche de spécimens du Cliff House Sandstone, Chaco Culture National Historical Park. Ces fossiles documentent la présence d’ammonites au Crétacé supérieur, pas l’instant de leur extinction à 66 Ma.",
+      "credit": "National Park Service / Phil Varela",
+      "license": "Domaine public · NPS",
+      "licenseURL": "https://www.nps.gov/aboutus/disclaimer.htm",
+      "source": "https://www.nps.gov/articles/000/fossil-mollusks.htm",
+      "original": "https://www.nps.gov/articles/000/images/Fig-11-CHCU-varela_etal_2019_CHCU_paleo_inventory_public.jpg"
+    },
+    {
+      "file": "assets/evidence/kp-triceratops-real.jpg",
+      "title": "Un crâne fossile restauré de Triceratops horridus",
+      "note": "Crâne exposé au Muséum national d’Histoire naturelle, Paris (MNHN 1912.20), découvert au Wyoming. Le montage comprend des parties restaurées en plâtre : il ne faut pas les confondre avec l’os fossile.",
+      "credit": "Jim Linwood",
+      "license": "CC BY 2.0",
+      "licenseURL": "https://creativecommons.org/licenses/by/2.0/",
+      "source": "https://commons.wikimedia.org/wiki/File:Triceratops_horridus_skull_in_the_Gallery_of_Paleontology_-_Paris._(8706783907).jpg",
+      "original": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Triceratops_horridus_skull_in_the_Gallery_of_Paleontology_-_Paris._%288706783907%29.jpg"
+    }
+  ]
+}
