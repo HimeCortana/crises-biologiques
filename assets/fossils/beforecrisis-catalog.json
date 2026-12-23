@@ -1,0 +1,23 @@
+[
+  {
+    "filename": "before-ord-isotelus-maximus.jpg",
+    "taxon": "Isotelus maximus",
+    "before_crisis": "Ordovicien–Silurien",
+    "age": "Ordovicien supérieur, Cincinnatien supérieur, Richmondien inférieur",
+    "formation": "Arnheim Formation, Sunset Member (près du sommet)",
+    "locality": "Flat Run Trilobite Quarry, Highland County, Ohio, États-Unis",
+    "museum": "Orton Geology Museum, Ohio State University, Columbus",
+    "credit": "James St. John",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0/",
+    "source": "https://commons.wikimedia.org/wiki/File:Isotelus_maximus_fossil_trilobite_with_healed_bite_mark_(Flat_Run_Trilobite_Lagerstatte,_Arnheim_Formation,_Upper_Ordovician;_Flat_Run_Quarry,_far-southwestern_Highland_County,_southwestern_Ohio,_USA)_1_(15262673675).jpg",
+    "image_url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Isotelus_maximus_fossil_trilobite_with_healed_bite_mark_%28Flat_Run_Trilobite_Lagerstatte%2C_Arnheim_Formation%2C_Upper_Ordovician%3B_Flat_Run_Quarry%2C_far-southwestern_Highland_County%2C_southwestern_Ohio%2C_USA%29_1_%2815262673675%29.jpg",
+    "asset_path": "/assets/fossils/before-ord-isotelus-maximus.jpg",
+    "bytes": 486029,
+    "sha256": "6352f3662489b1cfce38b65736a16a55ca539e608e512a8325311cc16997bda6",
+    "unmodified": true,
+    "role": "beforecrisis",
+    "context": "Spécimen représentatif de trilobite antérieur à la crise de fin Ordovicien. Ne constitue pas un échantillon de la coupe étudiée ni une mesure de biodiversité.",
+    "uncertainty": "Numéro de spécimen non indiqué. La déformation du côté droit est interprétée soit comme blessure cicatrisée par prédation, soit comme accident de mue ; ne pas présenter une morsure comme certaine. Collecté et préparé par Dan Cooper selon la légende source."
+  }
+]
