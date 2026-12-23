@@ -1,0 +1,50 @@
+{
+  "source": "https://github.com/js-arias/gm-paleomap",
+  "originals": [
+    "Scotese (2016), PALEOMAP PaleoAtlas for GPlates",
+    "Scotese and Wright (2018), PALEOMAP PaleoDEMs"
+  ],
+  "license": "CC BY 4.0",
+  "alterations": "Equal-area pixels resampled to an equirectangular image, custom colors, French labels following representative rotated cratonic points. Labels are not political boundaries. No glacial ice sheets.",
+  "interval_ma": 5,
+  "files": {
+    "paleomap-landscape-360-5.tab": "8995a961726064fb946eaff52de0e79391b4b40180259422364252d0f3425a77",
+    "pixel-ids-360.tab": "583952f0309d8cc9d7d962c860cba18590e1ef4809523f497584f1e88f53fbd6",
+    "paleomap-motion-120-5.tab": "59c71cae8aac8b445b165f80627cbdd186c761bc649f312898593cb364f63021",
+    "pixel-ids-120.tab": "935901ef593e8dc16b6d00a38c1792b8124c7c557cac024f3770834e87a3559a"
+  },
+  "label_source_pixels": {
+    "north": [
+      101,
+      648
+    ],
+    "south": [
+      201,
+      2868
+    ],
+    "africa": [
+      701,
+      2541
+    ],
+    "europe": [
+      301,
+      375
+    ],
+    "siberia": [
+      401,
+      326
+    ],
+    "india": [
+      501,
+      1385
+    ],
+    "australia": [
+      801,
+      3266
+    ],
+    "antarctica": [
+      802,
+      4560
+    ]
+  }
+}
